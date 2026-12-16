@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIVE SESSION: THE NEWBIE AFFILIATE GUIDE (NAG) by Clemment Udor</title>
+  <meta name="description" content="In a world where everyone think making money online is a scam... Here Is How Complete Newbies Are Making Legit Money Weekly Promoting Digital Products Online." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: '#0B1120',
+            deepSlate: '#111827',
+            cardSurface: '#162033',
+            cardBorder: '#26344D',
+            royalGold: '#F59E0B',
+            goldGlow: '#FBBF24',
+            emeraldBrand: '#059669',
+            emeraldBright: '#10B981',
+            urgentRed: '#EF4444'
+          },
+          fontFamily: {
+            serif: ['"Fraunces"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #0B1120;
+      color: #F8FAFC;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* High-Conversion Emerald Primary CTA Button */
+    .cta-register-btn {
+      background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      box-shadow: 0 14px 32px -6px rgba(16, 185, 129, 0.55);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cta-register-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 38px -4px rgba(16, 185, 129, 0.78);
+    }
+
+    /* Blinking Live Red Dot */
+    @keyframes livePulse {
+      0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.95);
+      }
+      50% {
+        opacity: 0.3;
+        transform: scale(0.82);
+        box-shadow: 0 0 0 6px rgba(239, 68, 68, 0);
+      }
+    }
+
+    .live-beacon {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 9999px;
+      background-color: #EF4444;
+      animation: livePulse 0.95s infinite ease-in-out;
+      flex-shrink: 0;
+    }
+
+    /* Blinking Red Arrows Pointing Inward at the Register Now CTA */
+    @keyframes blinkArrowRight {
+      0%, 100% {
+        opacity: 1;
+        transform: translateX(0) scale(1.15);
+        text-shadow: 0 0 12px rgba(239, 68, 68, 0.95);
+      }
+      50% {
+        opacity: 0.25;
+        transform: translateX(5px) scale(0.95);
+        text-shadow: none;
+      }
+    }
+
+    @keyframes blinkArrowLeft {
+      0%, 100% {
+        opacity: 1;
+        transform: translateX(0) scale(1.15);
+        text-shadow: 0 0 12px rgba(239, 68, 68, 0.95);
+      }
+      50% {
+        opacity: 0.25;
+        transform: translateX(-5px) scale(0.95);
+        text-shadow: none;
+      }
+    }
+
+    @keyframes blinkArrowDown {
+      0%, 100% {
+        opacity: 1;
+        transform: translateY(0) scale(1.1);
+      }
+      50% {
+        opacity: 0.25;
+        transform: translateY(4px) scale(0.95);
+      }
+    }
+
+    .red-arrow-left {
+      color: #EF4444;
+      font-weight: 900;
+      font-size: 1.45rem;
+      line-height: 1;
+      display: inline-block;
+      animation: blinkArrowRight 0.8s infinite ease-in-out;
+      flex-shrink: 0;
+    }
+
+    .red-arrow-right {
+      color: #EF4444;
+      font-weight: 900;
+      font-size: 1.45rem;
+      line-height: 1;
+      display: inline-block;
+      animation: blinkArrowLeft 0.8s infinite ease-in-out;
+      flex-shrink: 0;
+    }
+
+    .red-arrow-down {
+      color: #EF4444;
+      font-weight: 900;
+      font-size: 1.15rem;
+      line-height: 1;
+      display: inline-block;
+      animation: blinkArrowDown 0.8s infinite ease-in-out;
+    }
+
+    /* Slide-down animation for the live registration toast */
+    @keyframes slideDownToast {
+      0% {
+        opacity: 0;
+        transform: translate(-50%, -24px);
+      }
+      100% {
+        opacity: 1;
+        transform: translate(-50%, 0);
+      }
+    }
+
+    .toast-enter {
+      animation: slideDownToast 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Live Slot Claim Highlight Pulse */
+    @keyframes slotClaimFlash {
+      0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.9);
+      }
+      40% {
+        transform: scale(1.06);
+        box-shadow: 0 0 0 10px rgba(251, 191, 36, 0);
+      }
+      100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(251, 191, 36, 0);
+      }
+    }
+
+    .slot-claim-pulse {
+      animation: slotClaimFlash 0.9s ease-out;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-emeraldBright selection:text-midnight pb-20 sm:pb-24">
+
+  <!-- TOP FLOATING CONGRATULATIONS TOAST (SYNCHRONIZED WITH LOCALSTORAGE SLOTS) -->
+  <div
+    id="liveRegToast"
+    role="status"
+    aria-live="polite"
+    class="hidden fixed top-16 sm:top-20 left-1/2 -translate-x-1/2 z-50 w-[94%] max-w-lg rounded-2xl bg-deepSlate/95 backdrop-blur-md border-2 border-goldGlow shadow-[0_20px_50px_rgba(0,0,0,0.9)] px-4 py-3.5 text-white">
+    <div class="flex items-start gap-3">
+      <div class="w-10 h-10 rounded-full bg-emeraldBrand/25 border border-emeraldBright flex items-center justify-center text-lg flex-shrink-0">
+        🎉
+      </div>
+      <div class="flex-1 min-w-0 text-left">
+        <div class="flex items-center justify-between gap-2">
+          <span class="inline-flex items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-emeraldBright">
+            <span class="live-beacon" aria-hidden="true"></span>
+            <span>Live Masterclass Update</span>
+          </span>
+          <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-royalGold/20 border border-goldGlow/60 text-goldGlow whitespace-nowrap">
+            <span class="slots-remaining-count font-black text-white">50</span>/50 Slots Left
+          </span>
+        </div>
+        <p id="liveRegToastText" class="mt-1 text-xs sm:text-sm font-semibold text-slate-100 leading-snug">
+          🎉 Congratulations to Chinedu O.! Successfully registered &amp; claimed a promo slot.
+        </p>
+      </div>
+      <button
+        type="button"
+        onclick="hideRegToast()"
+        aria-label="Close notification"
+        class="text-slate-400 hover:text-white text-xs font-bold px-1.5 py-0.5">
+        ✕
+      </button>
+    </div>
+  </div>
+
+  <!-- STICKY TOP LIVE SESSION STATUS BAR (CLEAN NON-OVERLAPPING FLEX LAYOUT) -->
+  <header class="sticky top-0 z-40 bg-midnight/95 backdrop-blur-md border-b border-cardBorder text-white">
+    <div class="max-w-5xl mx-auto px-3 sm:px-4 py-2.5 flex items-center justify-between gap-2">
+      <!-- Left Session Title -->
+      <div class="hidden sm:flex items-center gap-2 min-w-0">
+        <span class="px-2 py-0.5 rounded bg-red-600 text-[10px] font-black uppercase tracking-wider text-white flex-shrink-0">
+          LIVE
+        </span>
+        <span class="text-xs sm:text-sm font-bold text-slate-100 truncate">
+          THE NEWBIE AFFILIATE GUIDE (NAG) <span class="hidden md:inline text-slate-400">&bull; Clemment Udor</span>
+        </span>
+      </div>
+
+      <!-- Right / Mobile-Centered Live Badges -->
+      <div class="w-full sm:w-auto flex items-center justify-between sm:justify-end gap-2">
+        <!-- Live Promo Slots Remaining Badge -->
+        <div class="live-slot-pill inline-flex items-center gap-2 px-2.5 sm:px-3 py-1 rounded-full bg-royalGold/15 border border-goldGlow/50 text-[11px] sm:text-xs font-extrabold text-goldGlow whitespace-nowrap">
+          <span class="live-beacon" aria-hidden="true"></span>
+          <span class="px-1.5 py-0.2 rounded bg-red-600 text-[9px] sm:text-[10px] font-black uppercase text-white tracking-wider">LIVE</span>
+          <span><span class="live-slots-count font-black text-white">50</span> of 50 Slots Remaining</span>
+        </div>
+
+        <!-- Dynamic Increasing Viewer Counter -->
+        <div class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full bg-cardSurface border border-cardBorder text-[11px] sm:text-xs font-extrabold text-slate-200 whitespace-nowrap">
+          <span class="w-2 h-2 rounded-full bg-emeraldBright animate-ping flex-shrink-0"></span>
+          <span>👁 <span class="live-viewer-count font-black text-white">210</span> watching</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 1: OPENING HOOK, MAIN 24-MINUTE LIVE WEBINAR & IMMEDIATE GENERAL CALL TO ACTION -->
+  <section class="relative bg-gradient-to-b from-midnight via-deepSlate to-midnight pt-8 pb-16 sm:pt-12 sm:pb-20 px-4 border-b border-cardBorder">
+    <div class="max-w-4xl mx-auto text-center">
+
+      <!-- Masterclass Pill -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-royalGold/15 border border-goldGlow/40 text-goldGlow text-[11px] sm:text-xs font-extrabold uppercase tracking-wider mb-4">
+        <span>✨ Free Live Digital Income Masterclass</span>
+      </div>
+
+      <!-- Exact Hook Before Video -->
+      <p class="italic font-semibold text-base sm:text-xl md:text-2xl text-slate-300 max-w-2xl mx-auto leading-snug">
+        In a world where everyone think making money online is a scam...
+      </p>
+
+      <h1 class="mt-3 sm:mt-4 text-2xl sm:text-4xl md:text-5xl font-extrabold text-white leading-[1.16] tracking-tight max-w-3xl mx-auto">
+        Here Is How Complete Newbies Are Making <span class="text-goldGlow">Legit Money Weekly</span> Promoting Digital Products Online
+      </h1>
+
+      <p class="mt-3.5 text-xs sm:text-sm font-medium text-slate-300">
+        🔴 Watch this live training session by <strong class="text-goldGlow">Clemment Udor</strong> uninterrupted to the end.
+      </p>
+
+      <!-- LIVE BROADCAST PLAYER CONTAINER -->
+      <div id="webinarPlayerCard" class="mt-6 sm:mt-8 rounded-2xl sm:rounded-3xl overflow-hidden bg-deepSlate border-2 border-goldGlow/50 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.85)] text-left">
+        <!-- Player Top Live Chrome -->
+        <div class="px-3.5 sm:px-5 py-2.5 bg-cardSurface border-b border-cardBorder flex flex-wrap items-center justify-between gap-2 text-xs text-white">
+          <div class="flex items-center gap-2">
+            <span class="live-beacon" aria-hidden="true"></span>
+            <span class="font-extrabold uppercase tracking-wider text-red-400">Live Training Room</span>
+            <span class="hidden sm:inline text-slate-400">&bull; Tap unmute on video player</span>
+          </div>
+          <div class="font-bold text-emeraldBright">
+            👁 <span class="live-viewer-count">210</span> people watching now
+          </div>
+        </div>
+
+        <!-- Embedded Webinar Video -->
+        <div class="aspect-video w-full bg-black">
+          <iframe
+            src="https://www.youtube.com/embed/X8-x5Q85p7w?rel=0&modestbranding=1&playsinline=1&iv_load_policy=3"
+            title="THE NEWBIE AFFILIATE GUIDE (NAG) Live Session by Clemment Udor"
+            class="w-full h-full"
+            frameborder="0"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <!-- Player Bottom Focus Notice -->
+        <div class="px-4 py-3 bg-cardSurface border-t border-cardBorder flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 text-xs">
+          <span class="text-slate-300">🎙 Host: <strong class="text-white">Clemment Udor</strong> — THE NEWBIE AFFILIATE GUIDE (NAG)</span>
+          <span class="text-goldGlow font-black uppercase tracking-wide">DONT SKIP ❌ ANY SECTION WATCH TILL THE END</span>
+        </div>
+      </div>
+
+      <!-- GENERAL CALL TO ACTION IMMEDIATELY BELOW THE WEBINAR VIDEO -->
+      <div id="primary-general-cta" class="mt-8 sm:mt-10 max-w-2xl mx-auto rounded-3xl p-6 sm:p-8 bg-cardSurface border-2 border-emeraldBright/60 shadow-[0_20px_50px_rgba(0,0,0,0.65)] text-center">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-midnight border border-goldGlow/40 text-goldGlow text-[11px] font-extrabold uppercase tracking-wider">
+          🎧 Full Focus Mode &bull; Watch Till The End
+        </span>
+        <h2 class="font-serif text-xl sm:text-3xl font-bold text-white mt-3 leading-snug">
+          Ready to Get Started? Claim Your 50-Slot Webinar Promo Below
+        </h2>
+
+        <div class="mt-5 pt-5 border-t border-cardBorder">
+          <div class="flex flex-wrap items-center justify-center gap-2">
+            <span class="live-slot-pill inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-royalGold/15 border border-goldGlow/50 text-xs font-extrabold text-goldGlow uppercase tracking-wide">
+              <span class="live-beacon" aria-hidden="true"></span>
+              <span>LIVE PROMO TRACKER: <span class="live-slots-count font-black text-white">50</span> of 50 Slots Remaining</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-950/80 border border-red-500/40 text-xs font-extrabold text-red-200 uppercase tracking-wide">
+              <span>⏳ Closes In: <span class="session-countdown font-mono font-black text-white">00h : 29m : 45s</span></span>
+            </span>
+          </div>
+
+          <div class="mt-4 flex items-center justify-center gap-2 sm:gap-3">
+            <span class="red-arrow-left" aria-hidden="true">➔</span>
+            <a
+              href="https://pay.stakecut.com/?p=65572&a=41231519"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex-1 py-4 px-4 sm:px-6 rounded-xl font-black text-xs sm:text-base cta-register-btn inline-flex items-center justify-center gap-2 uppercase tracking-wide text-center leading-snug">
+              <span>REGISTER NOW — CLAIM YOUR PROMO SLOT →</span>
+            </a>
+            <span class="red-arrow-right" aria-hidden="true">⬅</span>
+          </div>
+          <p class="mt-2.5 text-[11px] sm:text-xs font-semibold text-slate-300">
+            Instant Access to NAG + Free Affiliate Account &amp; 30-Day Support
+          </p>
+        </div>
+      </div>
+
+      <!-- STUDENT VIDEO TESTIMONIES SECTION (CHAKA JOY & CASSANDRA DAVID) -->
+      <div id="video-testimonies" class="mt-14 sm:mt-18 max-w-4xl mx-auto text-center">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-royalGold/15 border border-goldGlow/40 text-xs font-extrabold uppercase tracking-wider text-goldGlow">
+          <span>🎥 REAL VIDEO TESTIMONIES</span>
+        </span>
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-white mt-3 leading-tight max-w-2xl mx-auto">
+          Hear Directly From Beginners Who Changed Their Story With Affiliate Marketing
+        </h2>
+        <p class="mt-2.5 text-xs sm:text-base text-slate-300 max-w-2xl mx-auto">
+          Watch these unscripted video stories from everyday beginners who started with just their smartphones and built consistent weekly &amp; monthly income.
+        </p>
+
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 text-left">
+          <!-- Video Testimony 1: Chaka Joy -->
+          <div class="rounded-3xl overflow-hidden bg-deepSlate border border-cardBorder shadow-xl flex flex-col">
+            <div class="px-4 py-2.5 bg-cardSurface border-b border-cardBorder flex items-center justify-between gap-2 text-xs">
+              <span class="font-extrabold text-goldGlow uppercase tracking-wide">
+                Video Testimony #1 &bull; Chaka Joy
+              </span>
+              <span class="px-2 py-0.5 rounded-full bg-emeraldBrand/20 border border-emeraldBright/40 text-[10px] font-bold text-emeraldBright">
+                Verified Story
+              </span>
+            </div>
+            <div class="aspect-video w-full bg-black">
+              <iframe
+                src="https://www.youtube.com/embed/KX4kNn2WtsU?rel=0&modestbranding=1&playsinline=1&iv_load_policy=3"
+                title="Video Testimony #1 — Chaka Joy Affiliate Marketing Story"
+                class="w-full h-full"
+                frameborder="0"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="p-4 sm:p-5 bg-cardSurface text-slate-300 text-xs sm:text-sm leading-relaxed flex-1">
+              <p>
+                <strong class="text-white">Chaka Joy</strong> shares how she went from financial struggle to earning consistently every single month by promoting digital products with affiliate marketing.
+              </p>
+            </div>
+          </div>
+
+          <!-- Video Testimony 2: Cassandra David -->
+          <div class="rounded-3xl overflow-hidden bg-deepSlate border border-cardBorder shadow-xl flex flex-col">
+            <div class="px-4 py-2.5 bg-cardSurface border-b border-cardBorder flex items-center justify-between gap-2 text-xs">
+              <span class="font-extrabold text-goldGlow uppercase tracking-wide">
+                Video Testimony #2 &bull; Cassandra David
+              </span>
+              <span class="px-2 py-0.5 rounded-full bg-emeraldBrand/20 border border-emeraldBright/40 text-[10px] font-bold text-emeraldBright">
+                Verified Story
+              </span>
+            </div>
+            <div class="aspect-video w-full bg-black">
+              <iframe
+                src="https://www.youtube.com/embed/5NPn_g7ujfU?rel=0&modestbranding=1&playsinline=1&iv_load_policy=3"
+                title="Video Testimony #2 — Cassandra David NYSC Affiliate Marketing Story"
+                class="w-full h-full"
+                frameborder="0"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="p-4 sm:p-5 bg-cardSurface text-slate-300 text-xs sm:text-sm leading-relaxed flex-1">
+              <p>
+                <strong class="text-white">Cassandra David</strong> explains how she started as a serving NYSC corps member looking for extra income beyond ₦33k and transformed her finances through affiliate marketing.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 2: WHAT YOU WILL DISCOVER INSIDE THE NEWBIE AFFILIATE GUIDE (NAG) -->
+  <section class="py-14 sm:py-18 px-4 bg-deepSlate border-b border-cardBorder">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-emeraldBright">Inside THE NEWBIE AFFILIATE GUIDE (NAG)</span>
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-white mt-2">
+          What You Will Learn Inside This Step-by-Step Beginner Training
+        </h2>
+        <p class="mt-2.5 text-xs sm:text-base text-slate-300">
+          Everything is broken down in plain, practical steps so you can start and grow using just your smartphone—even with zero prior online experience.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="rounded-2xl p-6 bg-cardSurface border border-cardBorder shadow-md">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-goldGlow">Step 01 &bull; Foundation</div>
+          <h3 class="font-bold text-lg text-white mt-1">How Digital Product Affiliate Marketing Works</h3>
+          <p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Understand how recommending helpful digital products solves real problems and generates legitimate commissions—completely different from referral schemes, Ponzi platforms, or paid clicking tasks.
+          </p>
+        </div>
+
+        <div class="rounded-2xl p-6 bg-cardSurface border border-cardBorder shadow-md">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-goldGlow">Step 02 &bull; Product Selection</div>
+          <h3 class="font-bold text-lg text-white mt-1">How to Pick High-Demand "Hot" Digital Products</h3>
+          <p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Discover how to identify digital products people across Nigeria and Africa are already eager to buy, and grab your unique affiliate tracking link cleanly.
+          </p>
+        </div>
+
+        <div class="rounded-2xl p-6 bg-cardSurface border border-cardBorder shadow-md">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-goldGlow">Step 03 &bull; Content &amp; Traffic</div>
+          <h3 class="font-bold text-lg text-white mt-1">Creating Attention-Getting Content on Your Phone</h3>
+          <p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Learn simple content hooks and social media posting frameworks that attract interested strangers daily—even if you are starting with a brand-new account and zero followers.
+          </p>
+        </div>
+
+        <div class="rounded-2xl p-6 bg-cardSurface border border-cardBorder shadow-md">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-goldGlow">Step 04 &bull; Conversion &amp; Payouts</div>
+          <h3 class="font-bold text-lg text-white mt-1">Recommending Ethically &amp; Withdrawing Earnings</h3>
+          <p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
+            How to guide prospects naturally without sounding desperate, close sales respectfully, and withdraw your commissions directly to your local bank or mobile money account.
+          </p>
+        </div>
+      </div>
+
+      <!-- SECOND CALL TO ACTION BLOCK -->
+      <div class="mt-12 max-w-xl mx-auto rounded-2xl p-5 sm:p-7 bg-cardSurface border-2 border-cardBorder shadow-xl text-center">
+        <div class="flex flex-wrap items-center justify-center gap-2">
+          <span class="live-slot-pill inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-royalGold/15 border border-goldGlow/50 text-xs font-extrabold text-goldGlow uppercase tracking-wide">
+            <span class="live-beacon" aria-hidden="true"></span>
+            <span>LIVE PROMO TRACKER: <span class="live-slots-count font-black text-white">50</span> of 50 Slots Remaining</span>
+          </span>
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-950/80 border border-red-500/40 text-xs font-extrabold text-red-200 uppercase tracking-wide">
+            <span>⏳ Closes In: <span class="session-countdown font-mono font-black text-white">00h : 29m : 45s</span></span>
+          </span>
+        </div>
+
+        <div class="mt-3 flex items-center justify-center gap-2 text-xs font-bold text-slate-300">
+          <span class="red-arrow-down" aria-hidden="true">↓</span>
+          <span>Tap below to claim your slot before the promo closes</span>
+          <span class="red-arrow-down" aria-hidden="true">↓</span>
+        </div>
+
+        <div class="mt-3.5 flex items-center justify-center gap-2 sm:gap-3">
+          <span class="red-arrow-left" aria-hidden="true">➔</span>
+          <a
+            href="https://pay.stakecut.com/?p=65572&a=41231519"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 py-4 px-4 sm:px-5 rounded-xl font-black text-xs sm:text-base cta-register-btn inline-flex items-center justify-center gap-2 uppercase tracking-wide text-center leading-snug">
+            <span>REGISTER NOW — CLAIM YOUR PROMO SLOT →</span>
+          </a>
+          <span class="red-arrow-right" aria-hidden="true">⬅</span>
+        </div>
+        <p class="mt-2.5 text-[11px] sm:text-xs font-semibold text-slate-400">
+          Instant Access to NAG + Free Affiliate Account &amp; 30-Day Support
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: VERIFIED STUDENT RESULTS & TESTIMONIES GALLERY -->
+  <section id="student-testimonies" class="py-14 sm:py-20 px-4 bg-midnight border-b border-cardBorder">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-emeraldBrand/20 border border-emeraldBright/40 text-xs font-extrabold uppercase tracking-wider text-emeraldBright">
+          <span>✅ Real Student Results &amp; Payout Proofs</span>
+        </span>
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-white mt-3">
+          Real Results From Everyday Beginners
+        </h2>
+        <p class="mt-2.5 text-xs sm:text-base text-slate-300">
+          Everyday beginners who followed <strong class="text-white">THE NEWBIE AFFILIATE GUIDE (NAG)</strong> step by step using just their smartphones. <span class="text-goldGlow font-medium">(Tap any screenshot to zoom in)</span>
+        </p>
+      </div>
+
+      <!-- 4 Student Testimony Screenshots Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
+        <!-- Testimony 1 -->
+        <div
+          onclick="openLightbox('https://i.postimg.cc/0ymJhnYV/photo-2025-02-13-07-38-36.webp')"
+          class="group cursor-pointer rounded-3xl overflow-hidden bg-deepSlate border-2 border-cardBorder hover:border-emeraldBright shadow-lg hover:shadow-2xl transition-all flex flex-col">
+          <div class="bg-midnight/70 p-3 flex items-center justify-center">
+            <img
+              src="https://i.postimg.cc/0ymJhnYV/photo-2025-02-13-07-38-36.webp"
+              referrerpolicy="no-referrer"
+              loading="eager"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x700/111827/10B981?text=Verified+Student+Result+01';"
+              alt="Verified NAG Student Testimony 1"
+              class="w-full h-auto max-h-[480px] object-contain rounded-2xl group-hover:scale-[1.01] transition-transform" />
+          </div>
+          <div class="px-5 py-3.5 bg-cardSurface border-t border-cardBorder flex items-center justify-between gap-2 text-xs">
+            <span class="font-extrabold text-emeraldBright">✓ Verified NAG Student Result #01</span>
+            <span class="text-slate-400 font-semibold">🔍 Tap to enlarge</span>
+          </div>
+        </div>
+
+        <!-- Testimony 2 -->
+        <div
+          onclick="openLightbox('https://i.postimg.cc/jqgNfLqH/photo-2025-02-13-07-41-26-e1739657241973.webp')"
+          class="group cursor-pointer rounded-3xl overflow-hidden bg-deepSlate border-2 border-cardBorder hover:border-emeraldBright shadow-lg hover:shadow-2xl transition-all flex flex-col">
+          <div class="bg-midnight/70 p-3 flex items-center justify-center">
+            <img
+              src="https://i.postimg.cc/jqgNfLqH/photo-2025-02-13-07-41-26-e1739657241973.webp"
+              referrerpolicy="no-referrer"
+              loading="eager"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x700/111827/10B981?text=Verified+Student+Result+02';"
+              alt="Verified NAG Student Testimony 2"
+              class="w-full h-auto max-h-[480px] object-contain rounded-2xl group-hover:scale-[1.01] transition-transform" />
+          </div>
+          <div class="px-5 py-3.5 bg-cardSurface border-t border-cardBorder flex items-center justify-between gap-2 text-xs">
+            <span class="font-extrabold text-emeraldBright">✓ Verified NAG Student Result #02</span>
+            <span class="text-slate-400 font-semibold">🔍 Tap to enlarge</span>
+          </div>
+        </div>
+
+        <!-- Testimony 3 -->
+        <div
+          onclick="openLightbox('https://i.postimg.cc/x8Cz7S5j/photo-2025-02-13-07-39-42-e1739657471717-768x812.webp')"
+          class="group cursor-pointer rounded-3xl overflow-hidden bg-deepSlate border-2 border-cardBorder hover:border-emeraldBright shadow-lg hover:shadow-2xl transition-all flex flex-col">
+          <div class="bg-midnight/70 p-3 flex items-center justify-center">
+            <img
+              src="https://i.postimg.cc/x8Cz7S5j/photo-2025-02-13-07-39-42-e1739657471717-768x812.webp"
+              referrerpolicy="no-referrer"
+              loading="eager"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x700/111827/10B981?text=Verified+Student+Result+03';"
+              alt="Verified NAG Student Testimony 3"
+              class="w-full h-auto max-h-[480px] object-contain rounded-2xl group-hover:scale-[1.01] transition-transform" />
+          </div>
+          <div class="px-5 py-3.5 bg-cardSurface border-t border-cardBorder flex items-center justify-between gap-2 text-xs">
+            <span class="font-extrabold text-emeraldBright">✓ Verified NAG Student Result #03</span>
+            <span class="text-slate-400 font-semibold">🔍 Tap to enlarge</span>
+          </div>
+        </div>
+
+        <!-- Testimony 4 -->
+        <div
+          onclick="openLightbox('https://i.postimg.cc/d02rZ6Dq/photo-2025-02-13-07-41-09-e1739657878554.webp')"
+          class="group cursor-pointer rounded-3xl overflow-hidden bg-deepSlate border-2 border-cardBorder hover:border-emeraldBright shadow-lg hover:shadow-2xl transition-all flex flex-col">
+          <div class="bg-midnight/70 p-3 flex items-center justify-center">
+            <img
+              src="https://i.postimg.cc/d02rZ6Dq/photo-2025-02-13-07-41-09-e1739657878554.webp"
+              referrerpolicy="no-referrer"
+              loading="eager"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x700/111827/10B981?text=Verified+Student+Result+04';"
+              alt="Verified NAG Student Testimony 4"
+              class="w-full h-auto max-h-[480px] object-contain rounded-2xl group-hover:scale-[1.01] transition-transform" />
+          </div>
+          <div class="px-5 py-3.5 bg-cardSurface border-t border-cardBorder flex items-center justify-between gap-2 text-xs">
+            <span class="font-extrabold text-emeraldBright">✓ Verified NAG Student Result #04</span>
+            <span class="text-slate-400 font-semibold">🔍 Tap to enlarge</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA BLOCK RIGHT AFTER TESTIMONIES -->
+      <div class="mt-12 max-w-xl mx-auto rounded-2xl p-5 sm:p-7 bg-cardSurface border-2 border-cardBorder shadow-xl text-center">
+        <div class="flex flex-wrap items-center justify-center gap-2">
+          <span class="live-slot-pill inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-royalGold/15 border border-goldGlow/50 text-xs font-extrabold text-goldGlow uppercase tracking-wide">
+            <span class="live-beacon" aria-hidden="true"></span>
+            <span>LIVE PROMO TRACKER: <span class="live-slots-count font-black text-white">50</span> of 50 Slots Remaining</span>
+          </span>
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-950/80 border border-red-500/40 text-xs font-extrabold text-red-200 uppercase tracking-wide">
+            <span>⏳ Closes In: <span class="session-countdown font-mono font-black text-white">00h : 29m : 45s</span></span>
+          </span>
+        </div>
+
+        <div class="mt-3.5 flex items-center justify-center gap-2 sm:gap-3">
+          <span class="red-arrow-left" aria-hidden="true">➔</span>
+          <a
+            href="https://pay.stakecut.com/?p=65572&a=41231519"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 py-4 px-4 sm:px-5 rounded-xl font-black text-xs sm:text-base cta-register-btn inline-flex items-center justify-center gap-2 uppercase tracking-wide text-center leading-snug">
+            <span>REGISTER NOW — CLAIM YOUR PROMO SLOT →</span>
+          </a>
+          <span class="red-arrow-right" aria-hidden="true">⬅</span>
+        </div>
+        <p class="mt-2.5 text-[11px] sm:text-xs font-semibold text-slate-400">
+          Instant Access to NAG + Free Affiliate Account &amp; 30-Day Support
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3B: SPECIAL 50-SLOT WEBINAR PROMO & BONUS BREAKDOWN (PLACED AFTER TESTIMONIES) -->
+  <section id="promo-offer-section" class="py-14 sm:py-20 px-4 bg-gradient-to-b from-deepSlate via-midnight to-deepSlate border-b border-cardBorder">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-royalGold/15 border border-goldGlow/50 text-xs font-extrabold uppercase tracking-wider text-goldGlow">
+          <span class="live-beacon" aria-hidden="true"></span>
+          <span>Limited 50-Slot Webinar Promo</span>
+        </span>
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-white mt-3 leading-tight">
+          Why Today’s Live Session Attendees Get In At Nearly 50% Off
+        </h2>
+        <p class="mt-3 text-xs sm:text-base text-slate-300 leading-relaxed">
+          As explained inside the live training above, <strong class="text-white">THE NEWBIE AFFILIATE GUIDE (NAG)</strong> normally sells at its standard price of <span class="line-through font-bold text-slate-400">₦15,000 ($15)</span>. However, to reward fast action-takers watching this live session, <strong class="text-white">Clemment Udor</strong> opened <strong class="text-goldGlow">strictly 50 promo slots</strong> at a one-time discount.
+        </p>
+      </div>
+
+      <!-- PRICE COMPARISON & SAVINGS CARD -->
+      <div class="rounded-3xl bg-cardSurface border-2 border-goldGlow/70 shadow-2xl overflow-hidden">
+        <!-- Top Banner -->
+        <div class="bg-midnight text-white px-5 py-3.5 border-b border-cardBorder flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+          <span class="font-extrabold uppercase tracking-wide text-goldGlow">
+            🔥 First 50 Action-Takers Promo Offer
+          </span>
+          <span class="live-slot-pill inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-royalGold/20 border border-goldGlow/50 text-xs font-extrabold text-white">
+            <span class="live-beacon" aria-hidden="true"></span>
+            <span><span class="live-slots-count text-goldGlow font-black">50</span> of 50 Slots Remaining</span>
+          </span>
+        </div>
+
+        <div class="p-6 sm:p-10">
+          <!-- Price Drop Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center pb-8 border-b border-cardBorder">
+            <!-- Regular Price -->
+            <div class="rounded-2xl p-5 bg-midnight/70 border border-cardBorder text-center">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-slate-400">Standard Regular Price</span>
+              <div class="mt-2 text-2xl sm:text-3xl font-extrabold text-slate-500 line-through">
+                ₦15,000 / $15
+              </div>
+              <p class="mt-1.5 text-xs text-slate-400">
+                Automatic price immediately once all 50 promo slots are claimed
+              </p>
+            </div>
+
+            <!-- Live Webinar Promo Price -->
+            <div class="rounded-2xl p-5 bg-emeraldBrand/15 border-2 border-emeraldBright text-center relative">
+              <span class="inline-block px-3 py-0.5 rounded-full bg-emeraldBright text-midnight text-[10px] font-black uppercase tracking-wider">
+                Today’s Live Webinar Promo
+              </span>
+              <div class="mt-2 text-3xl sm:text-4xl font-black text-white">
+                ₦8,000 <span class="text-lg sm:text-xl font-extrabold text-emeraldBright">/ $8</span>
+              </div>
+              <p class="mt-1.5 text-xs font-bold text-emeraldBright">
+                You Save <span class="underline">₦7,000 ($7) Instantly</span> &bull; One-Time Access (No Monthly Fees)
+              </p>
+            </div>
+          </div>
+
+          <!-- 3 FAST-ACTION BONUSES INCLUDED (WORTH OVER $50) -->
+          <div class="mt-8">
+            <div class="text-center mb-6">
+              <span class="text-xs font-extrabold uppercase tracking-widest text-goldGlow">
+                🎁 Included Free When You Claim One of the 50 Slots
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mt-1">
+                3 Fast-Action Bonuses Included (Worth Over $50+)
+              </h3>
+            </div>
+
+            <div class="space-y-4">
+              <!-- Bonus 1 -->
+              <div class="rounded-2xl p-4 sm:p-5 bg-midnight/75 border border-cardBorder flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-xl bg-emeraldBright text-midnight font-black text-sm flex items-center justify-center flex-shrink-0">
+                  01
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h4 class="font-bold text-sm sm:text-base text-white">
+                      Free 1-Year Naspay Affiliate Account
+                    </h4>
+                    <span class="px-2.5 py-0.5 rounded-full bg-royalGold/20 border border-goldGlow/50 text-[11px] font-extrabold text-goldGlow">
+                      Value: $7 / ₦7,000 — FREE
+                    </span>
+                  </div>
+                  <p class="mt-1 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    Get instant access to a verified 1-year Naspay affiliate dashboard where you can pick hot digital products and withdraw your commissions smoothly.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Bonus 2 -->
+              <div class="rounded-2xl p-4 sm:p-5 bg-midnight/75 border border-cardBorder flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-xl bg-emeraldBright text-midnight font-black text-sm flex items-center justify-center flex-shrink-0">
+                  02
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h4 class="font-bold text-sm sm:text-base text-white">
+                      Weekly Live Coaching Classes (YouTube &amp; Google Meet)
+                    </h4>
+                    <span class="px-2.5 py-0.5 rounded-full bg-royalGold/20 border border-goldGlow/50 text-[11px] font-extrabold text-goldGlow">
+                      Value: $25 — FREE
+                    </span>
+                  </div>
+                  <p class="mt-1 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    Join Clemment Udor every week for live Q&amp;A sessions, practical screen-share walkthroughs, and content reviews so you never feel stuck.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Bonus 3 -->
+              <div class="rounded-2xl p-4 sm:p-5 bg-midnight/75 border border-cardBorder flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-xl bg-emeraldBright text-midnight font-black text-sm flex items-center justify-center flex-shrink-0">
+                  03
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h4 class="font-bold text-sm sm:text-base text-white">
+                      30-Day Direct DM Mentorship &amp; Implementation Support
+                    </h4>
+                    <span class="px-2.5 py-0.5 rounded-full bg-royalGold/20 border border-goldGlow/50 text-[11px] font-extrabold text-goldGlow">
+                      Value: $20 — FREE
+                    </span>
+                  </div>
+                  <p class="mt-1 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    Get direct 1-on-1 DM guidance for your first 30 days so every question you have while setting up and making your first sales is answered quickly.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MOTIVATIONAL VIDEO DIRECTLY AFTER PRICES EXPLANATION & BEFORE FINAL CTA -->
+      <div class="mt-12 sm:mt-14 max-w-3xl mx-auto text-center">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-royalGold/15 border border-goldGlow/40 text-xs font-extrabold uppercase tracking-wider text-goldGlow">
+          <span>🔥 Final Words Before You Decide</span>
+        </span>
+        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-3 leading-tight">
+          Watch This Before You Delay Another Day — Just Get Started!
+        </h3>
+        <p class="mt-2 text-xs sm:text-sm text-slate-300 max-w-xl mx-auto">
+          Don’t let fear, overthinking, or waiting for the “perfect time” hold you back from changing your financial story. Watch this short message right now:
+        </p>
+
+        <div class="mt-6 rounded-2xl sm:rounded-3xl overflow-hidden bg-deepSlate border-2 border-cardBorder shadow-2xl text-left">
+          <div class="px-4 py-2.5 bg-cardSurface border-b border-cardBorder flex items-center justify-between gap-2 text-xs">
+            <span class="font-extrabold text-goldGlow uppercase tracking-wide">
+              ▶ Special Message &bull; Just Get Started!!
+            </span>
+            <span class="text-slate-300 font-semibold">Tap to play with sound</span>
+          </div>
+          <div class="aspect-video w-full bg-black">
+            <iframe
+              src="https://www.youtube.com/embed/kX-thGMA7AM?rel=0&modestbranding=1&playsinline=1&iv_load_policy=3"
+              title="Just Get Started — Motivational Video"
+              class="w-full h-full"
+              frameborder="0"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+
+        <!-- CALL TO ACTION DIRECTLY AFTER THE MOTIVATIONAL VIDEO -->
+        <div class="mt-8 rounded-3xl p-6 sm:p-8 bg-cardSurface border-2 border-emeraldBright shadow-2xl text-center">
+          <div class="flex flex-wrap items-center justify-center gap-2">
+            <span class="live-slot-pill inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-royalGold/15 border border-goldGlow/50 text-xs font-extrabold text-goldGlow uppercase tracking-wide">
+              <span class="live-beacon" aria-hidden="true"></span>
+              <span>LIVE PROMO TRACKER: <span class="live-slots-count font-black text-white">50</span> of 50 Slots Remaining</span>
+            </span>
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-950/80 border border-red-500/40 text-xs font-extrabold text-red-200 uppercase tracking-wide">
+              <span>⏳ Price Reverts to ₦15,000 ($15) In: <span class="session-countdown font-mono font-black text-white">00h : 29m : 45s</span></span>
+            </span>
+          </div>
+
+          <div class="mt-4 max-w-xl mx-auto flex items-center justify-center gap-2 sm:gap-3">
+            <span class="red-arrow-left" aria-hidden="true">➔</span>
+            <a
+              href="https://pay.stakecut.com/?p=65572&a=41231519"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex-1 py-4 px-4 sm:px-5 rounded-xl font-black text-xs sm:text-base cta-register-btn inline-flex items-center justify-center gap-2 uppercase tracking-wide text-center leading-snug">
+              <span>REGISTER NOW — CLAIM YOUR PROMO SLOT →</span>
+            </a>
+            <span class="red-arrow-right" aria-hidden="true">⬅</span>
+          </div>
+          <p class="mt-2.5 text-[11px] sm:text-xs font-semibold text-slate-300">
+            Lock in the ₦8,000 / $8 Promo Price + All 3 Bonuses (Worth Over $50) Before the 50 Slots Fill Up
+          </p>
+        </div>
+      </div>
+
+      <!-- 4-QUESTION BEGINNER FAQ SECTION (PLACED RIGHT BEFORE FINAL CHECKOUT) -->
+      <div id="beginner-faq" class="mt-14 sm:mt-16 max-w-3xl mx-auto text-left">
+        <!-- Subtle Welcome-Back Banner for 3+ Return Visitors -->
+        <div
+          id="welcomeBackNotice"
+          class="hidden mb-6 rounded-2xl p-4 sm:p-5 bg-emeraldBrand/15 border-2 border-emeraldBright/60 text-center shadow-sm">
+          <p class="text-xs sm:text-sm font-bold text-emeraldBright leading-relaxed">
+            👋 Welcome back — you still have a saved spot at the <strong class="text-white">₦8,000 / $8 promo rate</strong> while slots remain.
+          </p>
+        </div>
+
+        <div class="text-center mb-6">
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-cardSurface border border-cardBorder text-goldGlow text-xs font-extrabold uppercase tracking-wider">
+            <span>❓ Quick Clarity Before You Join</span>
+          </span>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-3 leading-tight">
+            Frequently Asked Questions Before You Claim Your Slot
+          </h3>
+        </div>
+
+        <div class="space-y-3">
+          <!-- FAQ 1 -->
+          <details class="group rounded-2xl bg-cardSurface border border-cardBorder open:border-emeraldBright shadow-md transition-colors" open>
+            <summary class="flex items-center justify-between gap-3 p-4 sm:p-5 cursor-pointer list-none font-bold text-sm sm:text-base text-white">
+              <span>1. Can I do this using only my smartphone?</span>
+              <span class="w-7 h-7 rounded-full bg-midnight border border-cardBorder group-open:bg-emeraldBright group-open:text-midnight flex items-center justify-center text-sm font-black transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+            </summary>
+            <div class="px-4 sm:px-5 pb-4 sm:pb-5 pt-2 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-cardBorder">
+              Yes! The entire Newbie Affiliate Guide (NAG) training, Naspay affiliate setup, and daily promotion workflow are built 100% for smartphone execution—no laptop required.
+            </div>
+          </details>
+
+          <!-- FAQ 2 -->
+          <details class="group rounded-2xl bg-cardSurface border border-cardBorder open:border-emeraldBright shadow-md transition-colors">
+            <summary class="flex items-center justify-between gap-3 p-4 sm:p-5 cursor-pointer list-none font-bold text-sm sm:text-base text-white">
+              <span>2. Do I need to pay extra for an affiliate account?</span>
+              <span class="w-7 h-7 rounded-full bg-midnight border border-cardBorder group-open:bg-emeraldBright group-open:text-midnight flex items-center justify-center text-sm font-black transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+            </summary>
+            <div class="px-4 sm:px-5 pb-4 sm:pb-5 pt-2 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-cardBorder">
+              No. When you claim one of the 50 webinar promo slots today, you get a Free 1-Year Naspay Affiliate Account (normally $7 / ₦7,000) included at zero extra cost.
+            </div>
+          </details>
+
+          <!-- FAQ 3 -->
+          <details class="group rounded-2xl bg-cardSurface border border-cardBorder open:border-emeraldBright shadow-md transition-colors">
+            <summary class="flex items-center justify-between gap-3 p-4 sm:p-5 cursor-pointer list-none font-bold text-sm sm:text-base text-white">
+              <span>3. What if I have zero followers or zero marketing experience?</span>
+              <span class="w-7 h-7 rounded-full bg-midnight border border-cardBorder group-open:bg-emeraldBright group-open:text-midnight flex items-center justify-center text-sm font-black transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+            </summary>
+            <div class="px-4 sm:px-5 pb-4 sm:pb-5 pt-2 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-cardBorder">
+              NAG is built specifically for complete beginners starting from scratch. You will be shown step-by-step how to attract ready-to-buy prospects without needing a large audience or prior experience.
+            </div>
+          </details>
+
+          <!-- FAQ 4 -->
+          <details class="group rounded-2xl bg-cardSurface border border-cardBorder open:border-emeraldBright shadow-md transition-colors">
+            <summary class="flex items-center justify-between gap-3 p-4 sm:p-5 cursor-pointer list-none font-bold text-sm sm:text-base text-white">
+              <span>4. How do I get access after registering on Stakecut?</span>
+              <span class="w-7 h-7 rounded-full bg-midnight border border-cardBorder group-open:bg-emeraldBright group-open:text-midnight flex items-center justify-center text-sm font-black transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+            </summary>
+            <div class="px-4 sm:px-5 pb-4 sm:pb-5 pt-2 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-cardBorder">
+              Immediately after completing your ₦8,000 / $8 registration on Stakecut, you get instant access to your training dashboard, your free Naspay account activation link, and onboarding into Clemment Udor's 30-day direct support.
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: WHO THIS IS FOR vs NOT FOR + FINAL LIVE SESSION CTA -->
+  <section class="py-14 sm:py-20 px-4 bg-midnight text-white">
+    <div class="max-w-4xl mx-auto space-y-10">
+
+      <!-- Fit vs Non-Fit Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="rounded-3xl p-6 sm:p-8 bg-cardSurface border border-emeraldBright/40">
+          <h3 class="font-serif text-xl sm:text-2xl font-bold text-emeraldBright">✅ Who This Live Training Is For</h3>
+          <ul class="mt-4 space-y-2.5 text-xs sm:text-sm text-slate-200">
+            <li class="flex items-start gap-2.5">
+              <span class="text-emeraldBright font-black">✓</span>
+              <span>Complete beginners in Nigeria and across Africa looking for a practical smartphone skill.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-emeraldBright font-black">✓</span>
+              <span>Students, NYSC members, job seekers, and 9–5 workers ready to learn and follow step-by-step guidance.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-emeraldBright font-black">✓</span>
+              <span>Action-takers who want weekly coaching and direct support as they implement.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="rounded-3xl p-6 sm:p-8 bg-cardSurface border border-red-500/40">
+          <h3 class="font-serif text-xl sm:text-2xl font-bold text-red-400">✕ Who This Is NOT For</h3>
+          <ul class="mt-4 space-y-2.5 text-xs sm:text-sm text-slate-200">
+            <li class="flex items-start gap-2.5">
+              <span class="text-red-400 font-black">✕</span>
+              <span>Anyone looking for a <strong>get-rich-quick</strong> button or overnight money without effort.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-red-400 font-black">✕</span>
+              <span>People looking for a <strong>referral</strong>, <strong>Ponzi</strong>, or <strong>paid clicking/task</strong> platform.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-red-400 font-black">✕</span>
+              <span>People unwilling to watch the training video and apply what is taught.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- FINAL LIVE SESSION CTA CARD -->
+      <div class="rounded-3xl p-6 sm:p-10 bg-cardSurface border-2 border-goldGlow shadow-2xl text-center">
+        <!-- Welcome-Back Notice inside Final Checkout Card for 3+ Return Visitors -->
+        <div
+          id="welcomeBackCheckoutNotice"
+          class="hidden mb-5 rounded-xl px-4 py-2.5 bg-emeraldBrand/20 border border-emeraldBright/50 text-xs sm:text-sm font-bold text-emeraldBright">
+          👋 Welcome back — you still have a saved spot at the ₦8,000 / $8 promo rate while slots remain.
+        </div>
+
+        <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-midnight border border-goldGlow/50 text-xs font-extrabold uppercase tracking-wide text-goldGlow mb-4">
+          <span class="live-beacon" aria-hidden="true"></span>
+          <span>Live Session Ending Soon &bull; <span class="live-slots-count text-white font-black">50</span> of 50 Slots Remaining</span>
+        </div>
+
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-white leading-tight">
+          Ready to Start Your Legitimate Affiliate Marketing Journey?
+        </h2>
+        <p class="mt-3 text-xs sm:text-base text-slate-300 max-w-xl mx-auto">
+          Click the button below now to complete your registration for <strong class="text-white">THE NEWBIE AFFILIATE GUIDE (NAG)</strong> by <strong class="text-goldGlow">Clemment Udor</strong> before all 50 promo slots are claimed.
+        </p>
+
+        <div class="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-midnight border border-cardBorder text-xs sm:text-sm font-extrabold text-goldGlow">
+          <span>⏳ Promo Timer: <span class="session-countdown font-mono text-white">00h : 29m : 45s</span></span>
+        </div>
+
+        <div class="mt-5 max-w-xl mx-auto flex items-center justify-center gap-2 sm:gap-3">
+          <span class="red-arrow-left" aria-hidden="true">➔</span>
+          <a
+            href="https://pay.stakecut.com/?p=65572&a=41231519"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 py-4 px-4 sm:px-6 rounded-xl font-black text-xs sm:text-base cta-register-btn inline-flex items-center justify-center gap-2 uppercase tracking-wide text-center leading-snug">
+            <span>REGISTER NOW — CLAIM YOUR PROMO SLOT →</span>
+          </a>
+          <span class="red-arrow-right" aria-hidden="true">⬅</span>
+        </div>
+        <p class="mt-2.5 text-[11px] sm:text-xs font-semibold text-slate-300">
+          Instant Access to NAG + Free Affiliate Account &amp; 30-Day Support
+        </p>
+
+        <!-- Direct WhatsApp Payment & Question Support Link -->
+        <div class="mt-6 pt-5 border-t border-cardBorder">
+          <p class="text-xs text-slate-400">
+            Have a question or need help completing your payment?
+          </p>
+          <a
+            href="https://wa.me/2348081418051?text=Hello%2C%20I%20just%20watched%20Clemment%20Udor%27s%20NAG%20webinar%20and%20have%20a%20question%20before%20registering."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-2 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-midnight hover:bg-emeraldBrand/20 border border-emeraldBright/40 text-xs sm:text-sm font-bold text-emeraldBright transition-colors">
+            <span>💬 Chat With Support on WhatsApp (08081418051) →</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Footer Disclaimer -->
+      <footer class="text-center text-[11px] text-slate-400 max-w-2xl mx-auto leading-relaxed pt-2">
+        <p class="font-bold text-slate-300">THE NEWBIE AFFILIATE GUIDE (NAG) &bull; Live Training by Clemment Udor</p>
+        <p class="mt-1">
+          Disclaimer: Affiliate marketing requires learning, consistency, and honest application of the strategies taught. Individual results vary depending on personal effort and execution.
+        </p>
+      </footer>
+    </div>
+  </section>
+
+  <!-- SCROLL-TRIGGERED STICKY BOTTOM CTA BAR (HIDDEN WHILE WATCHING WEBINAR, APPEARS ONCE SCROLLED PAST PLAYER) -->
+  <div
+    id="smartStickyBar"
+    class="fixed bottom-0 inset-x-0 z-40 translate-y-full opacity-0 pointer-events-none transition-all duration-300 ease-out bg-deepSlate/95 backdrop-blur-md border-t-2 border-emeraldBright shadow-[0_-12px_30px_rgba(0,0,0,0.85)] px-3 py-2.5 sm:px-5 sm:py-3">
+    <div class="max-w-4xl mx-auto flex items-center justify-between gap-2.5">
+      <div class="min-w-0 text-left">
+        <div class="flex items-center gap-1.5 text-[11px] sm:text-xs font-extrabold text-goldGlow">
+          <span class="live-beacon" aria-hidden="true"></span>
+          <span><span class="live-slots-count text-white font-black">50</span>/50 Slots Left</span>
+          <span class="hidden sm:inline text-slate-400">&bull; ₦8,000 / $8 Promo</span>
+        </div>
+        <p class="text-[10px] sm:text-xs text-slate-300 truncate">
+          Instant NAG Access + Free Naspay Account
+        </p>
+      </div>
+      <a
+        href="https://pay.stakecut.com/?p=65572&a=41231519"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="px-4 py-2.5 sm:px-6 sm:py-3 rounded-xl font-black text-xs sm:text-sm cta-register-btn uppercase tracking-wide whitespace-nowrap flex-shrink-0">
+        REGISTER NOW →
+      </a>
+    </div>
+  </div>
+
+  <!-- IMAGE LIGHTBOX MODAL -->
+  <div
+    id="imageLightbox"
+    onclick="closeLightbox()"
+    class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-sm p-4 flex items-center justify-center">
+    <div class="relative max-w-2xl w-full" onclick="event.stopPropagation()">
+      <button
+        type="button"
+        onclick="closeLightbox()"
+        class="absolute -top-11 right-0 px-3.5 py-1.5 rounded-full bg-white text-midnight text-xs font-black uppercase tracking-wider shadow-lg">
+        ✕ Close
+      </button>
+      <img
+        id="lightboxImg"
+        src=""
+        referrerpolicy="no-referrer"
+        alt="Enlarged Student Testimony"
+        class="w-full max-h-[82vh] object-contain rounded-2xl border-2 border-white/20 bg-deepSlate" />
+    </div>
+  </div>
+
+  <!-- LIVE VIEWERS, LOCALSTORAGE SLOT PERSISTENCE, ADAPTIVE PACING, COUNTDOWN & STICKY BAR SCRIPTS -->
+  <script>
+    function openLightbox(src) {
+      const modal = document.getElementById('imageLightbox');
+      const img = document.getElementById('lightboxImg');
+      if (!modal || !img) return;
+      img.src = src;
+      modal.classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      const modal = document.getElementById('imageLightbox');
+      if (modal) modal.classList.add('hidden');
+    }
+
+    function hideRegToast() {
+      const toast = document.getElementById('liveRegToast');
+      if (toast) toast.classList.add('hidden');
+    }
+
+    // 1. Live Increasing Viewer Counter (Starts at 210, steadily climbs with natural fluctuations)
+    (function () {
+      let viewers = 210;
+      const maxViewers = 485;
+      const viewerEls = document.querySelectorAll('.live-viewer-count');
+
+      function updateViewers() {
+        const delta = Math.floor(Math.random() * 5) - 1;
+        viewers = Math.min(maxViewers, Math.max(210, viewers + delta));
+        viewerEls.forEach(function (el) {
+          el.textContent = viewers;
+        });
+      }
+
+      setInterval(updateViewers, 3600);
+    })();
+
+    // 2. Smart Live 50-Slot Promo Tracker + localStorage Persistence + Adaptive Pacing + Non-Repeating 30-Name Pool
+    (function () {
+      const FIRST_CLAIM_DELAY_MS = 6000;
+      const FAST_PACE_MS = 60 * 1000; // 1 minute on first visit while slots > 15
+      const SLOW_PACE_MS = 3 * 60 * 1000; // 3 minutes on return visits OR once slots <= 15
+      const INITIAL_SLOTS = 50;
+      const FLOOR_SLOTS = 7;
+
+      const KEY_SLOTS = 'nag_remaining_slots';
+      const KEY_VISITS = 'nag_visit_count';
+      const KEY_USED_NAMES = 'nag_used_name_indices';
+      const KEY_LAST_VISIT = 'nag_last_visit_ts';
+
+      const registrants = [
+        'Chinedu O.', 'Amina Bello', 'Tunde Adeyemi', 'Grace Okafor', 'Samuel Eze',
+        'Fatima Musa', 'Ibrahim Garba', 'Precious N.', 'Victor K.', 'Blessing U.',
+        'Daniel A.', 'Zainab S.', 'Emmanuel O.', 'Joy C.', 'Yusuf M.',
+        'Esther B.', 'Kolawole T.', 'Peace I.', 'Musa A.', 'Faith D.',
+        'Kingsley E.', 'Maryam L.', 'Oluwaseun P.', 'Deborah G.', 'Hassan Y.',
+        'Rebecca N.', 'Uche M.', 'Abigail R.', 'Abdullahi K.', 'Rachael O.'
+      ];
+
+      function safeGet(key) {
+        try { return localStorage.getItem(key); } catch (e) { return null; }
+      }
+
+      function safeSet(key, val) {
+        try { localStorage.setItem(key, val); } catch (e) {}
+      }
+
+      let visitCount = parseInt(safeGet(KEY_VISITS), 10);
+      if (isNaN(visitCount) || visitCount < 0) visitCount = 0;
+      visitCount += 1;
+      safeSet(KEY_VISITS, String(visitCount));
+
+      if (visitCount >= 3) {
+        const faqNotice = document.getElementById('welcomeBackNotice');
+        const checkoutNotice = document.getElementById('welcomeBackCheckoutNotice');
+        if (faqNotice) faqNotice.classList.remove('hidden');
+        if (checkoutNotice) checkoutNotice.classList.remove('hidden');
+      }
+
+      const now = Date.now();
+      const lastVisitTs = parseInt(safeGet(KEY_LAST_VISIT), 10) || now;
+      let remainingSlots = parseInt(safeGet(KEY_SLOTS), 10);
+
+      if (isNaN(remainingSlots)) {
+        remainingSlots = INITIAL_SLOTS;
+      } else if (visitCount > 1) {
+        const minsAway = (now - lastVisitTs) / (60 * 1000);
+        if (minsAway >= 15 && remainingSlots > FLOOR_SLOTS) {
+          remainingSlots = Math.max(FLOOR_SLOTS, remainingSlots - 2);
+        } else if (minsAway >= 3 && remainingSlots > FLOOR_SLOTS) {
+          remainingSlots = Math.max(FLOOR_SLOTS, remainingSlots - 1);
+        }
+      }
+      safeSet(KEY_SLOTS, String(remainingSlots));
+      safeSet(KEY_LAST_VISIT, String(now));
+
+      function getNextRegistrantName() {
+        let usedIndices = [];
+        try {
+          const raw = safeGet(KEY_USED_NAMES);
+          if (raw) usedIndices = JSON.parse(raw);
+          if (!Array.isArray(usedIndices)) usedIndices = [];
+        } catch (e) {
+          usedIndices = [];
+        }
+
+        if (usedIndices.length >= registrants.length) {
+          const lastIdx = usedIndices[usedIndices.length - 1];
+          usedIndices = [lastIdx];
+        }
+
+        const available = [];
+        for (let i = 0; i < registrants.length; i++) {
+          if (usedIndices.indexOf(i) === -1) available.push(i);
+        }
+
+        const pickIdx = available[Math.floor(Math.random() * available.length)];
+        usedIndices.push(pickIdx);
+        safeSet(KEY_USED_NAMES, JSON.stringify(usedIndices));
+        return registrants[pickIdx];
+      }
+
+      const slotEls = document.querySelectorAll('.live-slots-count');
+      const toastSlotEls = document.querySelectorAll('.slots-remaining-count');
+      const slotPills = document.querySelectorAll('.live-slot-pill');
+      const toastEl = document.getElementById('liveRegToast');
+      const toastTextEl = document.getElementById('liveRegToastText');
+      let toastTimeout = null;
+
+      function renderSlots(animatePulse) {
+        slotEls.forEach(function (el) {
+          el.textContent = remainingSlots;
+        });
+        toastSlotEls.forEach(function (el) {
+          el.textContent = remainingSlots;
+        });
+        if (animatePulse) {
+          slotPills.forEach(function (pill) {
+            pill.classList.remove('slot-claim-pulse');
+            void pill.offsetWidth;
+            pill.classList.add('slot-claim-pulse');
+          });
+        }
+      }
+
+      function showToastMessage(htmlMessage) {
+        if (!toastEl || !toastTextEl) return;
+        toastTextEl.innerHTML = htmlMessage;
+        toastEl.classList.remove('hidden', 'toast-enter');
+        void toastEl.offsetWidth;
+        toastEl.classList.add('toast-enter');
+
+        if (toastTimeout) clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(function () {
+          toastEl.classList.add('hidden');
+        }, 8000);
+      }
+
+      function scheduleNextTick() {
+        const useSlowPace = visitCount > 1 || remainingSlots <= 15;
+        const delayMs = useSlowPace ? SLOW_PACE_MS : FAST_PACE_MS;
+        setTimeout(triggerSlotUpdate, delayMs);
+      }
+
+      function triggerSlotUpdate() {
+        if (remainingSlots > FLOOR_SLOTS) {
+          remainingSlots -= 1;
+          safeSet(KEY_SLOTS, String(remainingSlots));
+          safeSet(KEY_LAST_VISIT, String(Date.now()));
+
+          const attendeeName = getNextRegistrantName();
+          renderSlots(true);
+          showToastMessage(
+            '🎉 Congratulations to <strong class="text-goldGlow">' +
+            attendeeName +
+            '</strong>! Successfully registered &amp; claimed a promo slot.'
+          );
+        } else {
+          remainingSlots = FLOOR_SLOTS;
+          safeSet(KEY_SLOTS, String(remainingSlots));
+          renderSlots(false);
+          showToastMessage(
+            '⏳ <strong>Reminder:</strong> Only <strong class="text-goldGlow">7 promo slots</strong> left before the price returns to <strong>₦15,000 / $15</strong>.'
+          );
+        }
+
+        scheduleNextTick();
+      }
+
+      renderSlots(false);
+      setTimeout(triggerSlotUpdate, FIRST_CLAIM_DELAY_MS);
+    })();
+
+    // 3. Synchronized Live Session Countdown Timer across all CTA blocks
+    (function () {
+      const DURATION_SEC = 29 * 60 + 45;
+      const STORAGE_KEY = 'nag_live_session_start_ts';
+
+      function pad(num) {
+        return num < 10 ? '0' + num : String(num);
+      }
+
+      function getSessionStart() {
+        try {
+          const saved = parseInt(localStorage.getItem(STORAGE_KEY), 10);
+          const now = Date.now();
+          if (saved && !isNaN(saved) && (now - saved) < DURATION_SEC * 1000) {
+            return saved;
+          }
+          localStorage.setItem(STORAGE_KEY, String(now));
+          return now;
+        } catch (e) {
+          return Date.now();
+        }
+      }
+
+      const timerEls = document.querySelectorAll('.session-countdown');
+
+      function updateCountdown() {
+        const start = getSessionStart();
+        const elapsed = Math.max(0, Math.floor((Date.now() - start) / 1000));
+        const remaining = DURATION_SEC - (elapsed % DURATION_SEC);
+
+        const hrs = Math.floor(remaining / 3600);
+        const mins = Math.floor((remaining % 3600) / 60);
+        const secs = remaining % 60;
+
+        const formatted = pad(hrs) + 'h : ' + pad(mins) + 'm : ' + pad(secs) + 's';
+        timerEls.forEach(function (el) {
+          el.textContent = formatted;
+        });
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+    })();
+
+    // 4. Smart Sticky Bottom Bar: Reveal ONLY after scrolling past the main webinar player card
+    (function () {
+      const playerCard = document.getElementById('webinarPlayerCard');
+      const stickyBar = document.getElementById('smartStickyBar');
+      if (!playerCard || !stickyBar) return;
+
+      function toggleStickyBar() {
+        const rect = playerCard.getBoundingClientRect();
+        const pastWebinar = rect.bottom < 80;
+        if (pastWebinar) {
+          stickyBar.classList.remove('translate-y-full', 'opacity-0', 'pointer-events-none');
+          stickyBar.classList.add('translate-y-0', 'opacity-100', 'pointer-events-auto');
+        } else {
+          stickyBar.classList.add('translate-y-full', 'opacity-0', 'pointer-events-none');
+          stickyBar.classList.remove('translate-y-0', 'opacity-100', 'pointer-events-auto');
+        }
+      }
+
+      window.addEventListener('scroll', toggleStickyBar, { passive: true });
+      window.addEventListener('resize', toggleStickyBar, { passive: true });
+      toggleStickyBar();
+    })();
+  </script>
+</body>
+</html>
